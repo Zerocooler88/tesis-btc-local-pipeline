@@ -1,0 +1,48 @@
+# =========================
+# Entornos virtuales
+# =========================
+.venv/
+.venv312/
+venv/
+
+# =========================
+# Caché y compilados de Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Configuración local de VS Code
+# =========================
+.vscode/
+
+# =========================
+# Datos pesados y salidas generadas
+# =========================
+data/raw_csv/
+data/raw_zips/
+data/bronze/
+data/silver/
+data/gold/
+data/tableau/
+reports/
+logs/
+
+# =========================
+# Archivos pesados generados
+# =========================
+*.parquet
+*.zip
+
+# =========================
+# Archivos temporales de sistema
+# =========================
+.DS_Store
+Thumbs.db
+Untitled*.ipynb
